@@ -1,6 +1,6 @@
 {
-  "name": "Mapa 3D — Sektor 7",
-  "description": "Interaktywna mapa 3D postapokaliptycznego sektora z detalami budynków, dróg, wraków i punktów orientacyjnych w stylu Google Maps.",
+  "name": "Carpentalle — Interaktywna mapa świata",
+  "description": "Interaktywna mapa świata Carpentalle z regionami, miejscami i widokiem 2D/3D.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

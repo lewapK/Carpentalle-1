@@ -222,6 +222,21 @@ export default function App() {
     <main className="relative h-[100dvh] w-screen overflow-hidden overscroll-none bg-[#0e212e] touch-none">
       <div ref={mountRef} className="absolute inset-0 h-full w-full touch-none" />
 
+      <header
+        className="pointer-events-none fixed top-3 left-3 z-30"
+        style={{ paddingTop: 'env(safe-area-inset-top)', paddingLeft: 'env(safe-area-inset-left)' }}
+      >
+        <div className="rounded-xl border border-[#4b604f]/80 bg-[#0e1714]/88 px-3 py-2 shadow-lg backdrop-blur-md">
+          <div className="flex items-center gap-2">
+            <span className="h-2.5 w-2.5 rounded-full border border-[#c9dfaa]/70 bg-[#8fbf7c] shadow-[0_0_12px_rgba(143,191,124,0.55)]" />
+            <div>
+              <p className="text-[13px] font-bold tracking-[0.16em] text-[#edf3e7] uppercase">Carpentalle</p>
+              <p className="text-[9px] font-medium tracking-[0.12em] text-[#93a095] uppercase">Mapa świata · 2065</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
       {showLabels && (
         <div className="pointer-events-none absolute inset-0 z-10 overflow-hidden select-none">
           {CARPENTALL_PLACES.map((p, idx) => (
