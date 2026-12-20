@@ -1,0 +1,6 @@
+{
+  "name": "Mapa 3D — Sektor 7",
+  "description": "Interaktywna mapa 3D postapokaliptycznego sektora z detalami budynków, dróg, wraków i punktów orientacyjnych w stylu Google Maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
