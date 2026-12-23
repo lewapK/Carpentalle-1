@@ -52,7 +52,7 @@ export const CARPENTALL_PLACES: PlaceLabel[] = [
   { id: 'fabryka', name: 'Fabryka', x: 2010, y: 1560, tier: 'landmark', group: 'kamieniec', dx: -44, dy: 8, yOffset3d: 34 },
   { id: 'magazyny', name: 'Magazyny', x: 2340, y: 1575, tier: 'landmark', group: 'kamieniec', dx: 4, dy: 4, yOffset3d: 22 },
   { id: 'elektrownia', name: 'Elektrownia', x: 2680, y: 1575, tier: 'landmark', group: 'kamieniec', dx: 44, dy: 12, yOffset3d: 54 },
-  { id: 'warsztat', name: 'Warsztat', x: 2095, y: 1735, tier: 'landmark', group: 'kamieniec', dx: -6, dy: 26, yOffset3d: 18 },
+  { id: 'warsztat', name: 'Warsztat Finna', x: 2095, y: 1735, tier: 'landmark', group: 'kamieniec', dx: -6, dy: 26, yOffset3d: 18 },
 
   // ── 5. WHISPERING WOOD (Miejscowość leśna) ───────────────────────────────
   { id: 'zalesie', name: 'Whispering Wood', subtitle: 'Miejscowość leśna', x: 1050, y: 345, tier: 'region', group: 'zalesie', dx: 18, dy: -14, yOffset3d: 28 },
